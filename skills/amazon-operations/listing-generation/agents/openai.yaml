@@ -1,0 +1,6 @@
+interface:
+  display_name: "listing 生成"
+  short_description: "仅手动选择后使用；生成亚马逊标题、五点与详情描述。"
+  default_prompt: "Use $listing-generation to generate an Amazon title, five bullet points, and product description from competitor ASIN data."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Amazon Ads Optimizer"
+  short_description: "Analyze Amazon ads search-term reports"
+  default_prompt: "Use $amazon-ads-optimizer to analyze my Amazon Ads search-term report."
+
+policy:
+  allow_implicit_invocation: false

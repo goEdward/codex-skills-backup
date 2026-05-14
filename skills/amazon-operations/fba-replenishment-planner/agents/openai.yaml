@@ -1,0 +1,6 @@
+interface:
+  display_name: "FBA补货规划"
+  short_description: "自动分析FBA补货、断货风险、发货与采购建议"
+  default_prompt: "Use $fba-replenishment-planner to analyze an asin补货建议 export and recommend FBA replenishment quantities."
+policy:
+  allow_implicit_invocation: false
