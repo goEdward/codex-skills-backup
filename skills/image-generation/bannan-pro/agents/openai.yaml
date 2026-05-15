@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bannan Pro"
+  short_description: "KUAI Nano Banana Pro image generation and edits"
+  default_prompt: "Use $bannan-pro to generate or edit an image with Bannan Pro."
+policy:
+  allow_implicit_invocation: false
